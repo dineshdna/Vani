@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vani — Privacy Policy</title>
+  <style>
+    :root {
+      --canvas: #F6F8F7;
+      --surface: #FFFFFF;
+      --ink: #000000;
+      --slate: #4A4A4F;
+      --hairline: #D4D6D5;
+      --carbon: #0C0B0F;
+      --vitrine-ink: #F6F8F7;
+      --amber: #F0A800;
+      --red: #D71921;
+      --link: #0071BB;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0B0B0E;
+        --surface: #16161A;
+        --ink: #F2F4F3;
+        --slate: #A2A6AE;
+        --hairline: #2A2B32;
+        --link: #4DA8EE;
+      }
+    }
+    * { box-sizing: border-box; border-radius: 0 !important; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: var(--carbon);
+      color: var(--vitrine-ink);
+      border-bottom: 1px solid var(--hairline);
+      padding: 36px 24px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #B8BCC2;
+      margin-bottom: 14px;
+    }
+    .led {
+      width: 9px;
+      height: 9px;
+      background: var(--amber);
+      display: inline-block;
+    }
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--vitrine-ink);
+    }
+    header p {
+      margin: 0;
+      font-size: 13px;
+      color: #B8BCC2;
+    }
+    main {
+      padding: 32px 24px 64px;
+    }
+    .summary {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-left: 3px solid var(--amber);
+      padding: 18px 20px;
+      margin-bottom: 32px;
+    }
+    .summary strong {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    section {
+      border-top: 1px solid var(--hairline);
+      padding: 22px 0;
+    }
+    h2 {
+      margin: 0 0 10px 0;
+      font-size: 16px;
+      font-weight: 600;
+      display: flex;
+      gap: 12px;
+    }
+    h2 span {
+      color: var(--slate);
+      font-variant-numeric: tabular-nums;
+      font-weight: 400;
+    }
+    p, li {
+      color: var(--slate);
+      margin: 0 0 10px 0;
+    }
+    ul {
+      margin: 8px 0 0 0;
+      padding-left: 20px;
+    }
+    li strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      border-top: 1px solid var(--hairline);
+      padding-top: 20px;
+      font-size: 13px;
+      color: var(--slate);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><span class="led"></span> VANI-01 · OFFLINE FIELD RECORDER</div>
+      <h1>Privacy Policy</h1>
+      <p>Effective Date: January 1, 2027 · Developer: Dinesh Reddy</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="summary">
+        <strong>100% On-Device. Zero Data Collected.</strong>
+        Vani does not collect, store, sell, or transmit your personal information, voice recordings, or transcripts. All speech recognition and journaling features run locally on your iPhone or Mac.
+      </div>
+
+      <section>
+        <h2><span>01</span> Audio Recordings &amp; Transcription</h2>
+        <p>All voice recording, speech-to-text transcription (TinyASR), voice activity detection (Silero VAD), language identification, semantic search, and task extraction execute locally on your device CPU.</p>
+        <p>Your recordings (<code>.m4a</code>) and transcripts remain strictly on your device. Vani contains no user accounts, no cloud backend, no advertisements, and no third-party analytics or tracking SDKs.</p>
+      </section>
+
+      <section>
+        <h2><span>02</span> Optional Device Permissions</h2>
+        <ul>
+          <li><strong>Microphone:</strong> Used exclusively to record voice notes and transcribe them locally.</li>
+          <li><strong>Location (When In Use):</strong> Optional. Used only to attach a neighborhood or city name to walk recordings. Never sent to the developer.</li>
+          <li><strong>Motion &amp; Fitness (iOS):</strong> Optional. Used only to attach step counts to walk recordings. Never leaves your device.</li>
+          <li><strong>Face ID / Touch ID:</strong> Optional. Handled entirely by Apple's LocalAuthentication framework to lock private notes. Vani never sees biometric data.</li>
+          <li><strong>Notifications:</strong> Optional. Used solely for local Time Capsule unlock reminders scheduled on your device.</li>
+          <li><strong>Files &amp; Folders:</strong> Accessed only when you explicitly import an audio file or select an Obsidian vault via Apple's system file picker.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span>03</span> Optional Language Pack Downloads</h2>
+        <p>English is bundled with Vani. If you choose to download additional language packs in <strong>Settings &rarr; Languages</strong>, your device makes a direct HTTPS request to download static <code>.tzf.gz</code> acoustic model weight files. No recordings, transcripts, or personal identifiers are uploaded.</p>
+      </section>
+
+      <section>
+        <h2><span>04</span> Apple System Services</h2>
+        <p><strong>Spotlight:</strong> Notes may be indexed locally on your device for private on-device search.</p>
+        <p><strong>iCloud:</strong> If iCloud Drive is enabled for your Apple ID, Apple may sync your local files privately inside your personal iCloud container under Apple's Privacy Policy. The developer has no access to your iCloud data.</p>
+      </section>
+
+      <section>
+        <h2><span>05</span> Data Control &amp; Deletion</h2>
+        <p>You control 100% of your data. You can delete individual recordings, empty Trash, or use 24-Hour Whispers that auto-delete after 24 hours. Uninstalling Vani removes all locally stored app data.</p>
+      </section>
+
+      <section>
+        <h2><span>06</span> Contact</h2>
+        <p>Questions about this Privacy Policy? Contact Dinesh Reddy at <a href="mailto:dineshdna@live.com">dineshdna@live.com</a>.</p>
+      </section>
+
+      <footer>
+        &copy; 2027 Dinesh Reddy · Vani Voice Field Recorder
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
